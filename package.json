@@ -1,0 +1,28 @@
+{
+  "name": "www-kurs-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "homepage": "https://radzikow.ski/kursy/typescript/",
+  "description": "Ćwiczenia, rozwiązania wzorcowe i automatyczne testy do kursu TypeScript 7.1 i Node.js 26 LTS",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/solutions.test.ts",
+    "test:exercises": "node --test tests/exercises.test.ts",
+    "test:vitest": "vitest run --typecheck",
+    "check": "npm run typecheck && npm test && npm run test:vitest"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.9.1",
+    "hono": "^5.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
