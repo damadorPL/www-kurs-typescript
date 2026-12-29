@@ -22,6 +22,6 @@ export function isNonEmptyString(_value: unknown): _value is string {
 }
 
 export function assertDefined<T>(_value: T | null | undefined, _label: string): asserts _value is T {
-  // TODO: Rzuć Error z komunikatem `Brak wymaganej wartości: ${label}`, jeśli wartość to null lub undefined.
+  // TODO: Rzuć Error z komunikatem `Brak wymaganej wartości: ${_label}`, jeśli wartość to null lub undefined.
   throw new Error('TODO: implement assertDefined')
 }
