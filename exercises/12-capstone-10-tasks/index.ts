@@ -8,12 +8,14 @@ export function cartTotal(_items: readonly CartItem[]): number {
 }
 
 export function formatId(_id: string | number): string {
+  // TODO: Dla liczby zwróć `#${String(_id).padStart(4, '0')}`, dla ciągu znaków zwróć _id.trim().toUpperCase().
   throw new Error('TODO: implement formatId')
 }
 
 export type Profile = { name: string; city: string; bio: string }
 
 export function updateProfile(_current: Profile, _changes: Partial<Profile>): Profile {
+  // TODO: Zwróć nowy obiekt bez mutowania _current.
   throw new Error('TODO: implement updateProfile')
 }
 
@@ -34,6 +36,7 @@ export function formatNotification(_item: AppNotification): string {
 export type Product = { id: number; name: string; price: number }
 
 export function isProduct(_value: unknown): _value is Product {
+  // TODO: Sprawdź pola id/price jako skończone liczby (Number.isFinite) i name jako string.
   throw new Error('TODO: implement isProduct')
 }
 
@@ -78,6 +81,7 @@ export async function loadAccount(_id: number): Promise<{
   passwordHash: string
   plan: Plan
 }> {
+  // TODO: Zwróć { id: _id, email: 'ada@example.com', passwordHash: 'hashed_secret', plan: 'pro' }.
   throw new Error('TODO: implement loadAccount')
 }
 

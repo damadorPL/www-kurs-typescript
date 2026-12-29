@@ -18,9 +18,11 @@ export function toOrderId(_raw: string): OrderId {
 }
 
 export function buildApiUrl(_route: ApiRoute): string {
+  // TODO: Zwróć `https://api.example.com${_route}`.
   throw new Error('TODO: implement buildApiUrl')
 }
 
 export function findOrderForUser(_userId: UserId, _orderId: OrderId): string {
+  // TODO: Zwróć `${_userId}:${_orderId}`.
   throw new Error('TODO: implement findOrderForUser')
 }

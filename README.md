@@ -48,7 +48,7 @@ Rozdziały o przeglądarce i React 19 ([R15](https://radzikow.ski/kursy/typescri
 
 ## Jak pracować z zadaniami
 
-1. Otwórz plik startowy w `exercises/<module>/index.ts` i uzupełnij implementację oznaczoną komentarzem `TODO`.
+1. Otwórz plik startowy w `exercises/<module>/index.ts` (w module 06 także `legacy-math.js`) i uzupełnij implementację oznaczoną komentarzem `TODO`.
 2. Uruchom `npm run typecheck` oraz `npm run test:exercises` (na starcie testy celowo zgłaszają `TODO: implement ...`, a po Twojej implementacji powinny przejść na zielono).
 3. Komenda `npm test` sprawdza wzorcowe rozwiązania w `solutions/`, a `npm run test:vitest` uruchamia testy typów (`*.test-d.ts`).
 4. Jeśli utkniesz, porównaj swoje rozwiązanie z wzorcem w `solutions/<module>/index.ts`.

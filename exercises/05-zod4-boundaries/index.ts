@@ -18,5 +18,6 @@ export const EnvSchema = z.object({
 })
 
 export function parseEnvPort(_env: Record<string, string | undefined>): number {
+  // TODO: Zamień pusty lub złożony wyłącznie ze spacji _env.PORT na undefined przed EnvSchema.parse() (domyślny port 3000).
   throw new Error('TODO: implement parseEnvPort')
 }

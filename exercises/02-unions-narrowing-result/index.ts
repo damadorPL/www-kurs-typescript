@@ -12,13 +12,16 @@ export function assertNever(_value: never): never {
 }
 
 export function describePayment(_state: PaymentState): string {
+  // TODO: Zwróć 'Oczekuje od <startedAt>', 'Opłacono <amountPln> PLN (<receiptId>)' lub 'Błąd: <reason>'; w default użyj assertNever().
   throw new Error('TODO: implement describePayment')
 }
 
 export function isNonEmptyString(_value: unknown): _value is string {
+  // TODO: Zwróć true tylko dla string z niepustym trim().
   throw new Error('TODO: implement isNonEmptyString')
 }
 
 export function assertDefined<T>(_value: T | null | undefined, _label: string): asserts _value is T {
+  // TODO: Rzuć Error z komunikatem `Brak wymaganej wartości: ${label}`, jeśli wartość to null lub undefined.
   throw new Error('TODO: implement assertDefined')
 }

@@ -23,5 +23,6 @@ export function parseToolCall(_rawJson: string): Result<SearchToolInput> {
 }
 
 export function formatAgentState(_state: AgentState): string {
+  // TODO: Zwróć 'Oczekiwanie na zadanie', `Krok ${_state.iteration}`, `Wynik: ${_state.answer}` lub `Błąd: ${_state.reason}` z exhaustive never.
   throw new Error('TODO: implement formatAgentState')
 }
