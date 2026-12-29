@@ -30,6 +30,6 @@ export const EnvSchema = z.object({
 
 export function parseEnvPort(env: Record<string, string | undefined>): number {
   const raw = env['PORT']
-  const parsed = EnvSchema.parse({ PORT: raw === '' ? undefined : raw })
+  const parsed = EnvSchema.parse({ PORT: raw?.trim() === '' ? undefined : raw })
   return parsed.PORT
 }

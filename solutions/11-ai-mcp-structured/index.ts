@@ -42,5 +42,9 @@ export function formatAgentState(state: AgentState): string {
       return `Wynik: ${state.answer}`
     case 'error':
       return `Błąd: ${state.reason}`
+    default: {
+      const unreachable: never = state
+      return unreachable
+    }
   }
 }
